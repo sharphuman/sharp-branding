@@ -1,0 +1,11 @@
+streamlit
+anthropic
+openai
+PyGithub
+pypdf
+python-docx
+fpdf
+opencv-python-headless
+Pillow
+numpy<2.0.0
+packaging
